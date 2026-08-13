@@ -1,84 +1,49 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "image_banner": {
-      "type": "image-banner",
-      "blocks": {
-        "heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "Browse our latest products",
-            "heading_size": "h0"
-          }
-        },
-        "button": {
-          "type": "buttons",
-          "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "heading",
-        "button"
-      ],
+    "purelane_hero": {
+      "type": "purelane-hero",
       "settings": {
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
-        "image_behavior": "none",
-        "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
+        "background_color": "#4b3a8f",
+        "accent_color": "#b8701c",
+        "heading_line_1": "Clean",
+        "heading_line_2": "That",
+        "heading_line_3": "Lasts",
+        "description": "Homecare that works on the toughest grime, made from plants. Kind to your home, your family and the world outside it.",
+        "primary_label": "Shop now",
+        "primary_link": "shopify://collections/all",
+        "secondary_label": "How it works",
+        "secondary_link": "#how-it-works",
+        "slide_1_label": "Single bottle",
+        "slide_1_badge": "33% off",
+        "slide_2_label": "Any 2 products",
+        "slide_2_price": "₹349",
+        "slide_2_compare": "₹598",
+        "slide_2_badge": "Save ₹249",
+        "slide_3_label": "Any 3 products",
+        "slide_3_price": "₹499",
+        "slide_3_compare": "₹897",
+        "slide_3_badge": "Save ₹398"
       }
     },
-    "featured_collection": {
-      "type": "featured-collection",
+
+    "purelane_product_grid": {
+      "type": "purelane-product-grid",
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
+        "heading": "Our cleaning essentials",
         "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "padding_top": 44,
-        "padding_bottom": 36
+        "products_to_show": 8
       }
+    },
+
+    "purelane_how_it_works": {
+      "type": "purelane-how-it-works",
+      "settings": {}
     }
   },
+
   "order": [
-    "image_banner",
-    "featured_collection"
+    "purelane_hero",
+    "purelane_product_grid",
+    "purelane_how_it_works"
   ]
 }
